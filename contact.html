@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系方式 | 个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== 导航栏 ========== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">&lt;<span>Code</span>/&gt;</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html" class="active">联系</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="切换导航菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== 主体内容 ========== -->
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <!-- 页面标题 -->
+        <h1 class="section-title">联系我</h1>
+        <p class="section-subtitle">有合作意向或技术问题？欢迎随时联系</p>
+
+        <!-- 联系信息 + 表单 -->
+        <div class="contact-grid fade-in">
+
+          <!-- 左侧：联系方式 -->
+          <div class="contact-info">
+            <h3>联系方式</h3>
+
+            <div class="contact-item">
+              <span class="icon">&#9993;</span>
+              <span>hello@example.com</span>
+            </div>
+
+            <div class="contact-item">
+              <span class="icon">&#128187;</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                github.com/codewhale
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="icon">&#128172;</span>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                @codewhale_dev
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="icon">&#128205;</span>
+              <span>中国 · 北京</span>
+            </div>
+
+            <div style="margin-top: 24px; padding: 16px; background: var(--bg-card); border-radius: var(--radius); border: 1px solid var(--border);">
+              <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                <strong style="color: var(--text-primary);">可用时间段：</strong><br>
+                周一至周五 09:00 – 18:00 (UTC+8)<br>
+                邮件通常在 24 小时内回复。
+              </p>
+            </div>
+          </div>
+
+          <!-- 右侧：联系表单 -->
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name">姓名</label>
+              <input type="text" id="name" name="name" placeholder="你的姓名" required>
+            </div>
+            <div class="form-group">
+              <label for="email">邮箱</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">留言内容</label>
+              <textarea id="message" name="message" placeholder="请输入你想说的话…" required></textarea>
+            </div>
+            <button type="submit" class="btn">发送消息</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 <a href="index.html">CodeWhale</a>. Built with &hearts;</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

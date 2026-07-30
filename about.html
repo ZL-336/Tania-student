@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我 | 个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== 导航栏 ========== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">&lt;<span>Code</span>/&gt;</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html" class="active">关于</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="切换导航菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== 主体内容 ========== -->
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <!-- 页面标题 -->
+        <h1 class="section-title">关于我</h1>
+        <p class="section-subtitle">了解我的经历与技术栈</p>
+
+        <!-- 关于内容：头像 + 介绍 -->
+        <div class="about-grid fade-in">
+          <!-- 头像占位（可替换为真实照片） -->
+          <div class="avatar">
+            <span>&#128187;</span>
+          </div>
+
+          <div class="about-content">
+            <h3>全栈开发者 / 开源爱好者</h3>
+            <p>
+              我是一名充满热情的全栈开发者，拥有 5 年以上的 Web 开发经验。
+              从前端界面到后端服务、从数据库设计到部署运维，我享受将想法
+              转化为可靠产品的全过程。
+            </p>
+            <p>
+              我热爱开源社区，积极参与多个开源项目的维护与贡献。
+              在工作之余，我喜欢研究新技术的底层原理，并尝试用它们
+              构建有趣的小工具。
+            </p>
+            <p>
+              <strong>技术关键词：</strong>
+              JavaScript / TypeScript, React, Vue, Node.js, Python,
+              Rust, Docker, PostgreSQL, Redis, CI/CD
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 技能详情区块 -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <h2 class="section-title">技能栈</h2>
+        <p class="section-subtitle">日常工作中常用的技术与工具</p>
+
+        <div class="about-grid fade-in">
+          <div></div><!-- 占位保持与上面头像对齐 -->
+          <div class="about-content">
+            <h3>前端</h3>
+            <p>HTML5 / CSS3 / JavaScript (ES6+) · React / Vue · Tailwind · Webpack / Vite</p>
+            <h3 style="margin-top: 24px;">后端</h3>
+            <p>Node.js (Express / Koa) · Python (FastAPI) · Rust (Actix) · RESTful / GraphQL</p>
+            <h3 style="margin-top: 24px;">数据库 &amp; 运维</h3>
+            <p>PostgreSQL · MySQL · Redis · MongoDB · Docker · Nginx · GitHub Actions</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 <a href="index.html">CodeWhale</a>. Built with &hearts;</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
